@@ -13,12 +13,12 @@ time represented in seconds
 # Save
 | size  | Java | Python |
 | ------------- | ------------- | ------------ |
-| 17  | Content Cell  | ------------ |
-| 31  | Content Cell  | -------------|
-| 48  | Content Cell  | -------------|
-| 1000  | Content Cell  | -------------|
-| 10000  | Content Cell  | -------------|
-| 100000 | Content Cell  | -------------|
+| 17  | Content Cell  | 0.003 |
+| 31  | Content Cell  | 0.003 |
+| 48  | Content Cell  | 0.006 |
+| 1000  | Content Cell  | 0.055 |
+| 10000  | Content Cell  | 1.169 |
+| 100000 | Content Cell  | 194.561 |
 
 # isConnected
 | size  | Java | Python |
@@ -33,20 +33,20 @@ time represented in seconds
 # shortest_dist
 | size  | Java | Python |
 | ------------- | ------------- | ------------ |
-| 17  | Content Cell  | ------------ |
-| 31  | Content Cell  | -------------|
-| 48  | Content Cell  | -------------|
-| 1000  | Content Cell  | -------------|
-| 10000  | Content Cell  | -------------|
-| 100000 | Content Cell  | -------------|
+| 17  | Content Cell  | 0.005 |
+| 31  | Content Cell  | 0.004|
+| 48  | Content Cell  | 0.005|
+| 1000  | Content Cell  | 0.043 |
+| 10000  | Content Cell  | 0.326 |
+| 100000 | Content Cell  | 11.795 |
 
 # center
 | size  | Java | Python |
 | ------------- | ------------- | ------------ |
-| 17  | 0.069  | ------------ |
-| 31  | 0.083  | -------------|
-| 48  | 0.098  | -------------|
-| 1000  | 3.380 | -------------|
+| 17  | 0.069  | 0.007 |
+| 31  | 0.083  | 0.013|
+| 48  | 0.098  |  0.031|
+| 1000  | 3.380 | 35.872|
 | 10000  | 528  | -------------|
 | 100000 | Content Cell  | -------------|
 
