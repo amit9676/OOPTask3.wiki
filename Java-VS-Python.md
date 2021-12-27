@@ -10,16 +10,6 @@ time represented in seconds
 | 10000  | 3.461  | 1.421 |
 | 100000 | 20.932 | 200.045 |
 
-# Save
-| size  | Java | Python |
-| ------------- | ------------- | ------------ |
-| 17  | 0.119  | 0.003 |
-| 31  | Content Cell  | 0.003 |
-| 48  | Content Cell  | 0.006 |
-| 1000  | Content Cell  | 0.055 |
-| 10000  | Content Cell  | 1.169 |
-| 100000 | Content Cell  | 194.561 |
-
 # isConnected
 | size  | Java | Python |
 | ------------- | ------------- | ------------ |
@@ -57,5 +47,4 @@ time represented in seconds
 | 48 (10 cities) | 0.498  | 0.077 |
 | 1000 (30 cities) | 4.794  | 50.293 |
 | 10000 (30 cities) | 82.000 | 1166.185 |
-| 10000 (50 cities) | 333  | -------------|
 | 100000 (10 cities) | 304  | 800 |
